@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Jupyter
+*.ipynb_checkpoints/
+
+# 生成的模型结果和图
+*.pkl
+*.png
+
+# 预处理数据（二进制）
+data_preprocessed.npz
+
+# 临时文件
+*.log
+*.tmp
+*.bak
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Isaac Sim
+*.usd
+*..usda
+*.usdc

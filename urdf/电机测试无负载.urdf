@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="电机测试无负载">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="-0.011 0.000929623031088534 -0.321"
+        rpy="0 0 0" />
+      <mass
+        value="117.9" />
+      <inertia
+        ixx="3.3405"
+        ixy="-6.18924923010922E-17"
+        ixz="-6.59021448523323E-19"
+        iyy="2.5545"
+        iyz="-5.64175161437177E-15"
+        izz="0.982500000000001" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://电机测试无负载/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.776470588235294 0.756862745098039 0.737254901960784 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://电机测试无负载/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="motor_link">
+    <inertial>
+      <origin
+        xyz="1.34719095652143E-16 5.55111512312578E-17 -0.0729999999999998"
+        rpy="0 0 0" />
+      <mass
+        value="0" />
+      <inertia
+        ixx="0"
+        ixy="0"
+        ixz="0"
+        iyy="0"
+        iyz="0"
+        izz="0" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://电机测试无负载/meshes/motor_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://电机测试无负载/meshes/motor_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="motor_joint"
+    type="fixed">
+    <origin
+      xyz="0.0729999999999998 0 0"
+      rpy="1.5707963267949 0 1.5707963267949" />
+    <parent
+      link="base_link" />
+    <child
+      link="motor_link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="load_link">
+    <inertial>
+      <origin
+        xyz="0.0645782408406911 2.55346279821979E-18 -0.00803881235878216"
+        rpy="0 0 0" />
+      <mass
+        value="0.760601161285857" />
+      <inertia
+        ixx="0.00032"
+        ixy="0"
+        ixz="0.00025"
+        iyy="0.00881"
+        iyz="0"
+        izz="0.00900" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://电机测试无负载/meshes/load_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.776470588235294 0.756862745098039 0.737254901960784 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://电机测试无负载/meshes/load_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="load_joint"
+    type="continuous">
+    <origin
+      xyz="0 0 0"
+      rpy="0 0 0" />
+    <parent
+      link="motor_link" />
+    <child
+      link="load_link" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+</robot>
